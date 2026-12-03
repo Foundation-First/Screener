@@ -17,6 +17,7 @@
     --orange-light:#fdf1ea;
     --teal:        #98ca3b;
     --teal-light:  #f0f5eb;
+    --teal-dark:   #46700f;
     --yellow:      #f5a623;
     --yellow-light:#fef8ec;
     --slate:       #2c3a3a;
@@ -81,7 +82,7 @@
     border: 1px solid #c2cfe0;
     border-radius: 99px;
     padding: 4px 12px;
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 600;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -152,7 +153,7 @@
     font-weight: 700;
     letter-spacing: 0.14em;
     text-transform: uppercase;
-    color: var(--orange);
+    color: var(--orange-dark);
     margin-bottom: 16px;
     padding-bottom: 8px;
     border-bottom: 1px solid var(--border);
@@ -160,7 +161,7 @@
 
   .field-label {
     display: block;
-    font-size: 12px;
+    font-size: 13px;
     font-weight: 600;
     letter-spacing: 0.04em;
     text-transform: uppercase;
@@ -218,7 +219,7 @@
     margin-top: 8px;
   }
 
-  .options-grid .option-card span { font-size: 12.5px; }
+  .options-grid .option-card span { font-size: 14px; }
 
   .option-card {
     display: flex;
@@ -242,7 +243,7 @@
     margin-top: 2px; flex-shrink: 0;
   }
 
-  .option-card span { font-size: 13px; line-height: 1.4; color: var(--slate); }
+  .option-card span { font-size: 14px; line-height: 1.4; color: var(--slate); }
 
   .child-row {
     display: flex;
@@ -258,8 +259,8 @@
   .child-row label { font-size: 13px; font-weight: 600; color: var(--navy); flex-shrink: 0; min-width: 56px; }
   .child-row select { width: auto; min-width: 180px; margin: 0; font-size: 14px; }
   .child-row .child-status { font-size: 12px; font-weight: 600; margin-left: auto; }
-  .child-status.ok-green { color: var(--teal); }
-  .child-status.out      { color: var(--orange); }
+  .child-status.ok-green { color: var(--teal-dark); }
+  .child-status.out      { color: var(--orange-dark); }
 
   .btn-add-child {
     display: inline-flex; align-items: center; gap: 6px;
@@ -310,7 +311,7 @@
   .fpl-table td.right { text-align: right; }
   .fpl-table tr:last-child td { border-bottom: none; }
   .tier-100 { color: #7b3fa0; font-weight: 600; }
-  .tier-200 { color: var(--teal); font-weight: 600; }
+  .tier-200 { color: var(--teal-dark); font-weight: 600; }
   .tier-350 { color: #a06b00; font-weight: 600; }
 
   .contact-section {
@@ -332,7 +333,7 @@
   }
 
   .privacy-note {
-    font-size: 11px; color: var(--slate-mid);
+    font-size: 13px; color: var(--slate-mid);
     background: var(--off-white);
     border-radius: 6px; padding: 8px 12px;
     margin-top: 10px; line-height: 1.5;
@@ -400,14 +401,14 @@
 
   .result-tag {
     display: inline-block;
-    font-size: 10px; font-weight: 700;
+    font-size: 12px; font-weight: 700;
     letter-spacing: 0.12em; text-transform: uppercase;
     padding: 3px 10px; border-radius: 99px;
     margin-bottom: 10px;
   }
 
-  .eligible   .result-tag { background: var(--teal);   color: var(--white); }
-  .ineligible .result-tag { background: var(--orange); color: var(--white); }
+  .eligible   .result-tag { background: var(--teal-dark);   color: var(--white); }
+  .ineligible .result-tag { background: var(--orange-dark); color: var(--white); }
 
   .result-heading {
     font-family: 'Montserrat', sans-serif;
