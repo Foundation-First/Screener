@@ -313,6 +313,7 @@
   .tier-100 { color: #7b3fa0; font-weight: 600; }
   .tier-200 { color: var(--teal-dark); font-weight: 600; }
   .tier-350 { color: #a06b00; font-weight: 600; }
+  .tier-smi { color: var(--navy); font-weight: 600; }
 
   .contact-section {
     margin-top: 24px;
@@ -521,7 +522,7 @@
   <header class="header">
     <div class="program-pill" id="t-program-pill">Virginia Early Childhood Care and Education</div>
     <h1 id="t-h1">Does your child <span class="accent">qualify</span> for publicly funded childcare in Virginia?</h1>
-    <p class="header-lead" id="t-header-lead">Answer a few questions to find out if your family may be eligible for Early Head Start, Head Start, the Virginia Preschool Initiative (VPI), or the Mixed Delivery (MD) program — all high-quality childcare for eligible children ages birth through 5.</p>
+    <p class="header-lead" id="t-header-lead">Answer a few questions to find out if your family may be eligible for Early Head Start, Head Start, the Virginia Preschool Initiative (VPI), the Mixed Delivery (MD) program, or the Child Care Subsidy Program — high-quality childcare and help with child care costs for eligible children ages birth through 5.</p>
     <div class="disclaimer">
       <div class="disc-icon">i</div>
       <span id="t-disclaimer">This tool is not an official eligibility determination. Eligibility is confirmed when you apply directly to a program.</span>
@@ -571,24 +572,25 @@
 
     <span class="fpl-hint" onclick="toggleFpl()" id="t-fpl-hint">▾ 2026 income eligibility thresholds</span>
     <div class="fpl-table-wrap" id="fpl-table">
-      <p style="color:var(--navy);font-weight:600;font-size:15px;margin-bottom:6px;" id="t-fpl-title">2026 Federal Poverty Level Guidelines</p>
+      <p style="color:var(--navy);font-weight:600;font-size:15px;margin-bottom:6px;" id="t-fpl-title">2026 Income Eligibility Guidelines</p>
       <table class="fpl-table">
         <tr>
           <th id="t-fpl-h1">Family size</th>
           <th class="right"><span class="tier-100" id="t-fpl-h2">100% FPL</span></th>
           <th class="right"><span class="tier-200" id="t-fpl-h3">200% FPL</span></th>
           <th class="right"><span class="tier-350" id="t-fpl-h4">350% FPL</span></th>
+          <th class="right"><span class="tier-smi" id="t-fpl-h5">85% SMI</span></th>
         </tr>
-        <tr><td>1</td><td class="right tier-100">$15,960</td><td class="right tier-200">$31,920</td><td class="right tier-350">$55,860</td></tr>
-        <tr><td>2</td><td class="right tier-100">$21,640</td><td class="right tier-200">$43,280</td><td class="right tier-350">$75,740</td></tr>
-        <tr><td>3</td><td class="right tier-100">$27,320</td><td class="right tier-200">$54,640</td><td class="right tier-350">$95,620</td></tr>
-        <tr><td>4</td><td class="right tier-100">$33,000</td><td class="right tier-200">$66,000</td><td class="right tier-350">$115,500</td></tr>
-        <tr><td>5</td><td class="right tier-100">$38,680</td><td class="right tier-200">$77,360</td><td class="right tier-350">$135,380</td></tr>
-        <tr><td>6</td><td class="right tier-100">$44,360</td><td class="right tier-200">$88,720</td><td class="right tier-350">$155,260</td></tr>
-        <tr><td>7</td><td class="right tier-100">$50,040</td><td class="right tier-200">$100,080</td><td class="right tier-350">$175,140</td></tr>
-        <tr><td>8</td><td class="right tier-100">$55,720</td><td class="right tier-200">$111,440</td><td class="right tier-350">$195,020</td></tr>
+        <tr><td>1</td><td class="right tier-100">$15,960</td><td class="right tier-200">$31,920</td><td class="right tier-350">$55,860</td><td class="right tier-smi">—</td></tr>
+        <tr><td>2</td><td class="right tier-100">$21,640</td><td class="right tier-200">$43,280</td><td class="right tier-350">$75,740</td><td class="right tier-smi">$82,952</td></tr>
+        <tr><td>3</td><td class="right tier-100">$27,320</td><td class="right tier-200">$54,640</td><td class="right tier-350">$95,620</td><td class="right tier-smi">$102,470</td></tr>
+        <tr><td>4</td><td class="right tier-100">$33,000</td><td class="right tier-200">$66,000</td><td class="right tier-350">$115,500</td><td class="right tier-smi">$121,989</td></tr>
+        <tr><td>5</td><td class="right tier-100">$38,680</td><td class="right tier-200">$77,360</td><td class="right tier-350">$135,380</td><td class="right tier-smi">$141,507</td></tr>
+        <tr><td>6</td><td class="right tier-100">$44,360</td><td class="right tier-200">$88,720</td><td class="right tier-350">$155,260</td><td class="right tier-smi">$161,025</td></tr>
+        <tr><td>7</td><td class="right tier-100">$50,040</td><td class="right tier-200">$100,080</td><td class="right tier-350">$175,140</td><td class="right tier-smi">$164,685</td></tr>
+        <tr><td>8</td><td class="right tier-100">$55,720</td><td class="right tier-200">$111,440</td><td class="right tier-350">$195,020</td><td class="right tier-smi">$168,344</td></tr>
       </table>
-      <p style="font-size:13px;color:var(--slate-mid);margin-top:8px;line-height:1.5;" id="t-fpl-note">100% FPL is the primary income threshold for Head Start. 200% FPL applies to VPI and Mixed Delivery. Families between 200–350% FPL may qualify for Mixed Delivery through Ready Region North Central regional criteria. Other qualifying factors may apply regardless of income.</p>
+      <p style="font-size:13px;color:var(--slate-mid);margin-top:8px;line-height:1.5;" id="t-fpl-note">100% FPL is the primary income threshold for Head Start. 200% FPL applies to VPI and Mixed Delivery. Families between 200–350% FPL may qualify for Mixed Delivery through Ready Region North Central regional criteria. 85% of State Median Income (SMI) is the limit for the Child Care Subsidy Program. Other qualifying factors may apply regardless of income.</p>
     </div>
 
     <div style="margin-top:20px;">
@@ -689,9 +691,12 @@
 // ─── generate unique id for data storage on FF SharePoint ──────────────────────────────────────────────────────
 const SESSION_ID = crypto.randomUUID();
 // ─── 2026 FPL thresholds ──────────────────────────────────────────────────────
-const FPL_100 = [15060, 20440, 25820, 31200, 36580, 41960, 47340, 52720];
+const FPL_100 = [15960, 21640, 27320, 33000, 38680, 44360, 50040, 55720];
 const FPL_200 = [31920, 43280, 54640, 66000, 77360, 88720, 100080, 111440];
 const FPL_350 = [55860, 75740, 95620, 115500, 135380, 155260, 175140, 195020];
+// ─── 2026 Child Care Subsidy limits: 85% State Median Income (annual, VDOE flyer)
+// Flyer starts at household size 2; size 1 uses the size-2 limit.
+const SMI_85 = [82952, 82952, 102470, 121989, 141507, 161025, 164685, 168344];
 
 // ─── Regional factors (trigger MD eligibility regardless of income) ───────────
 const REGIONAL_FACTORS = ['young-parents','parent-disability','military','single-parent',
@@ -721,7 +726,7 @@ const T = {
     'lang-toggle':     'Ver en Español',
     't-program-pill':  'Early Childhood Programs',
     't-h1':            'Does your child <span class="accent">qualify</span> for publicly funded childcare in Virginia?',
-    't-header-lead':   "Answer a few questions to find out if your family may be eligible for Early Head Start, Head Start, the Virginia Preschool Initiative (VPI), or the Mixed Delivery (MD) program — high-quality childcare for eligible children ages birth through 5.",
+    't-header-lead':   "Answer a few questions to find out if your family may be eligible for Early Head Start, Head Start, the Virginia Preschool Initiative (VPI), the Mixed Delivery (MD) program, or the Child Care Subsidy Program — high-quality childcare and help with child care costs for eligible children ages birth through 5.",
     't-disclaimer':    'This tool is not an official eligibility determination. Eligibility is confirmed when you apply directly to a program.',
     't-sec1':          'About Your Family',
     't-county-label':  'County or City',
@@ -730,9 +735,9 @@ const T = {
     't-select-ph':     'Select…',
     't-income-label':  'Annual household income ($)',
     't-fpl-hint':      '▾ 2026 income eligibility thresholds',
-    't-fpl-title':     '2026 Federal Poverty Level Guidelines',
-    't-fpl-h1': 'Family size', 't-fpl-h2': '100% FPL', 't-fpl-h3': '200% FPL', 't-fpl-h4': '350% FPL',
-    't-fpl-note':      '100% FPL is the primary income threshold for Head Start. 200% FPL applies to VPI and Mixed Delivery. Families between 200–350% FPL may qualify for Mixed Delivery through Ready Region North Central regional criteria. Other qualifying factors may apply regardless of income.',
+    't-fpl-title':     '2026 Income Eligibility Guidelines',
+    't-fpl-h1': 'Family size', 't-fpl-h2': '100% FPL', 't-fpl-h3': '200% FPL', 't-fpl-h4': '350% FPL', 't-fpl-h5': '85% SMI',
+    't-fpl-note':      '100% FPL is the primary income threshold for Head Start. 200% FPL applies to VPI and Mixed Delivery. Families between 200–350% FPL may qualify for Mixed Delivery through Ready Region North Central regional criteria. 85% of State Median Income (SMI) is the limit for the Child Care Subsidy Program. Other qualifying factors may apply regardless of income.',
     't-other-q':       'Does any of the following apply to your family?',
     't-other-opt':     '(optional — select all that apply)',
     't-oc1':  'Parent or guardian did not complete high school',
@@ -784,11 +789,10 @@ const T = {
     'r-prog-hs': '<strong>Head Start</strong> — federally funded early learning for income-eligible children 3–5. Age eligibility may vary by location. <a href="https://www.acf.hhs.gov/ohs" target="_blank">Learn more</a>',    
     'r-prog-vpi':        '<strong>Virginia Preschool Initiative (VPI)</strong> — free preschool for eligible 3- and 4-year-olds. Age eligibility may vary by location. <a href="https://www.doe.virginia.gov/teaching-learning-assessment/early-childhood-care-education/virginia-preschool-initiative" target="_blank">Learn more</a>',
     'r-prog-md':         '<strong>Mixed Delivery (MD)</strong> — high-quality childcare for eligible children 0–5. <a href="https://foundationfirstva.org/mixed-delivery/" target="_blank">Learn more</a>',
-    'r-other1': '<strong>Child Care Subsidy Program (CCSP)</strong> — financial assistance for qualifying working families. <a href="https://www.dss.virginia.gov/family/cc/index.cgi" target="_blank">Learn more</a>',
-    'r-other2': '<strong>Head Start / Early Head Start</strong> — federal program for low-income families, children 0–5. <a href="https://www.acf.hhs.gov/ohs" target="_blank">Find a program</a>',
-    'r-other3': '<strong>Virginia Preschool Initiative (VPI)</strong> — free preschool for income-eligible 3- and 4-year-olds. <a href="https://www.doe.virginia.gov/teaching-learning-assessment/early-childhood-care-education/virginia-preschool-initiative" target="_blank">Learn more</a>',
+    'r-prog-subsidy':    '<strong>Child Care Subsidy Program</strong> — help paying for child care with a provider you choose, for families where parents are working, looking for work, or in school or training. A copayment may apply, and some localities have waitlists. <a href="https://commonhelp.virginia.gov/" target="_blank">Apply through Virginia CommonHelp</a>',
     'r-other4': 'Ready to apply? <a href="https://applyforchildcare.schoolmint.com/login" target="_blank">Apply through SchoolMint</a>',
     'r-other5': 'Looking for programs near you? <a href="https://families.vareadytofindchildcare.com/welcome" target="_blank">Search the Marketplace Child Care Finder</a>',
+    'r-other-website': 'Want help finding care? <a href="https://foundationfirstva.org/looking-for-childcare/" target="_blank">Visit the Foundation First website</a>',
     'r-apply-schoolmint':  'Ready to apply? <a href="https://applyforchildcare.schoolmint.com/login" target="_blank">Apply through SchoolMint</a>',
     'r-apply-marketplace': 'Looking for programs near you? <a href="https://families.vareadytofindchildcare.com/welcome" target="_blank">Search the Marketplace Child Care Finder</a>',
   },
@@ -796,7 +800,7 @@ const T = {
     'lang-toggle':     'View in English',
     't-program-pill':  'Programas de Primera Infancia',
     't-h1':            '¿<span class="accent">Califica</span> su hijo para el cuidado infantil financiado con fondos públicos en Virginia?',
-    't-header-lead':   'Responda algunas preguntas para saber si su familia puede ser elegible para Early Head Start, Head Start, la Iniciativa Preescolar de Virginia (VPI), o el programa de Mixed Delivery — cuidado infantil de alta calidad y de día completo para niños elegibles desde el nacimiento hasta los 5 años.',
+    't-header-lead':   'Responda algunas preguntas para saber si su familia puede ser elegible para Early Head Start, Head Start, la Iniciativa Preescolar de Virginia (VPI), el programa de Mixed Delivery o el Programa de Subsidio para el Cuidado Infantil — cuidado infantil de alta calidad y ayuda con los costos del cuidado infantil para niños elegibles desde el nacimiento hasta los 5 años.',
     't-disclaimer':    'Esta herramienta no es una determinación oficial de elegibilidad. La elegibilidad se confirma cuando usted aplica directamente a un programa.',
     't-sec1':          'Sobre Su Familia',
     't-county-label':  'Condado o Ciudad',
@@ -805,9 +809,9 @@ const T = {
     't-select-ph':     'Seleccione…',
     't-income-label':  'Ingresos anuales del hogar ($)',
     't-fpl-hint':      '▾ Límites de ingresos elegibles 2026',
-    't-fpl-title':     'Pautas del Nivel Federal de Pobreza 2026',
-    't-fpl-h1': 'Tamaño familiar', 't-fpl-h2': '100% FPL', 't-fpl-h3': '200% FPL', 't-fpl-h4': '350% FPL',
-    't-fpl-note':      'El 100% FPL es el umbral de ingresos principal para Head Start. El 200% FPL aplica para VPI y Mixed Delivery. Las familias entre 200–350% FPL pueden calificar para Mixed Delivery mediante criterios regionales. Otros factores pueden aplicar independientemente del ingreso.',
+    't-fpl-title':     'Pautas de Elegibilidad de Ingresos 2026',
+    't-fpl-h1': 'Tamaño familiar', 't-fpl-h2': '100% FPL', 't-fpl-h3': '200% FPL', 't-fpl-h4': '350% FPL', 't-fpl-h5': '85% SMI',
+    't-fpl-note':      'El 100% FPL es el umbral de ingresos principal para Head Start. El 200% FPL aplica para VPI y Mixed Delivery. Las familias entre 200–350% FPL pueden calificar para Mixed Delivery mediante criterios regionales. El 85% del Ingreso Medio Estatal (SMI) es el límite para el Programa de Subsidio para el Cuidado Infantil. Otros factores pueden aplicar independientemente del ingreso.',
     't-other-q':       '¿Aplica alguna de las siguientes situaciones a su familia?',
     't-other-opt':     '(opcional — seleccione todas las que apliquen)',
     't-oc1':  'El padre o tutor no completó la escuela secundaria',
@@ -859,11 +863,10 @@ const T = {
     'r-prog-hs': '<strong>Head Start</strong> — aprendizaje temprano financiado federalmente para niños elegibles de 3–5. La elegibilidad por edad puede variar. <a href="https://www.acf.hhs.gov/ohs" target="_blank">Más información</a>',    
     'r-prog-vpi':        '<strong>Iniciativa Preescolar de Virginia (VPI)</strong> — preescolar gratuito para niños elegibles de 3 y 4 años. La elegibilidad por edad puede variar. <a href="https://www.doe.virginia.gov/early-child/preschool-initiative" target="_blank">Más información</a>',
     'r-prog-md':         '<strong>Mixed Delivery (MD)</strong> — cuidado infantil de alta calidad y día completo para niños elegibles 0–5. <a href="https://foundationfirstva.org/mixed-delivery/" target="_blank">Más información</a>',
-    'r-other1': '<strong>Programa de Subsidio para el Cuidado Infantil (CCSP)</strong> — asistencia financiera para familias trabajadoras. <a href="https://www.dss.virginia.gov/family/cc/index.cgi" target="_blank">Más información</a>',
-    'r-other2': '<strong>Head Start / Early Head Start</strong> — programa federal para familias de bajos ingresos, niños 0–5. <a href="https://www.acf.hhs.gov/ohs" target="_blank">Encontrar un programa</a>',
-    'r-other3': '<strong>Iniciativa Preescolar de Virginia (VPI)</strong> — preescolar gratuito para niños de 3 y 4 años. <a href="https://www.doe.virginia.gov/teaching-learning-assessment/early-childhood-care-education/virginia-preschool-initiative" target="_blank">Más información</a>',
+    'r-prog-subsidy':    '<strong>Programa de Subsidio para el Cuidado Infantil</strong> — ayuda para pagar el cuidado infantil con el proveedor que usted elija, para familias donde los padres trabajan, buscan empleo, o estudian o reciben capacitación. Puede aplicarse un copago y algunas localidades tienen listas de espera. <a href="https://commonhelp.virginia.gov/" target="_blank">Aplique a través de Virginia CommonHelp</a>',
     'r-other4': '¿Listo para aplicar? <a href="https://applyforchildcare.schoolmint.com/login" target="_blank">Aplique a través de SchoolMint</a>',
     'r-other5': '¿Busca programas cerca de usted? <a href="https://families.vareadytofindchildcare.com/welcome" target="_blank">Buscar en el Marketplace Child Care Finder</a>',
+    'r-other-website': '¿Necesita ayuda para encontrar cuidado infantil? <a href="https://foundationfirstva.org/looking-for-childcare/" target="_blank">Visite el sitio web de Foundation First</a>',
     'r-apply-schoolmint':  '¿Listo para aplicar? <a href="https://applyforchildcare.schoolmint.com/login" target="_blank">Aplique a través de SchoolMint</a>',
     'r-apply-marketplace': '¿Busca programas cerca de usted? <a href="https://families.vareadytofindchildcare.com/welcome" target="_blank">Buscar en el Marketplace Child Care Finder</a>',
   }
@@ -912,6 +915,7 @@ function matchedPrograms(p) {
   }
   if (p.vpi) out.push('VPI');
   if (p.md)  out.push('Mixed Delivery');
+  if (p.subsidy) out.push('Child Care Subsidy');
   return out;
 }
 function addChild() {
@@ -979,7 +983,7 @@ function clearFieldError(fId, eId) {
 // ─── Eligibility logic ────────────────────────────────────────────────────────
 function determinePrograms(income, size, factors, ages) {
   const idx = Math.min(size - 1, 7);
-  const p   = { hs: false, vpi: false, md: false};
+  const p   = { hs: false, vpi: false, md: false, subsidy: false };
 
   const hasEligibleChild  = ages.some(a => a <= 5);
   const hasVPIChild       = ages.some(a => a === 3 || a === 4);
@@ -1004,11 +1008,20 @@ function determinePrograms(income, size, factors, ages) {
     }
   }
 
-  // Mixed Delivery
+  // Mixed Delivery: up to 200% FPL; disability, homelessness, no high school
+  // diploma, or kinship/foster care at any income; regional factors up to 350% FPL.
   if (hasEligibleChild) {
-    if (income <= FPL_200[idx] || hasDisability || hasHomeless || hasNoHS || hasRegional) {
+    if (income <= FPL_200[idx] || hasDisability || hasHomeless || hasNoHS || hasKinship ||
+        (hasRegional && income <= FPL_350[idx])) {
       p.md = true;
     }
+  }
+
+  // Child Care Subsidy: income up to 85% SMI. The parental-activity requirement
+  // (working, job search, school/training) is stated in the result text rather
+  // than asked, so this is a "potentially eligible" match.
+  if (hasEligibleChild && income <= SMI_85[idx]) {
+    p.subsidy = true;
   }
 
   return p;
@@ -1036,7 +1049,7 @@ function checkEligibility() {
   const factors = Array.from(document.querySelectorAll('[name="other-criteria"]:checked')).map(c => c.value);
   const programs = determinePrograms(income, size, factors, ages);
 
-  const anyMatch    = programs.hs || programs.vpi || programs.md;
+  const anyMatch    = programs.hs || programs.vpi || programs.md || programs.subsidy;
 
   let result;
   if (anyMatch)       result = 'eligible';
@@ -1107,6 +1120,11 @@ function renderResult(result, programs) {
       li.innerHTML = `<span class="r-icon">→</span><span>${t('r-prog-md')}</span>`;
       list.appendChild(li);
     }
+    if (programs.subsidy) {
+      const li = document.createElement('li');
+      li.innerHTML = `<span class="r-icon">→</span><span>${t('r-prog-subsidy')}</span>`;
+      list.appendChild(li);
+    }
     const liSM = document.createElement('li');
     liSM.innerHTML = `<span class="r-icon">→</span><span>${t('r-apply-schoolmint')}</span>`;
     list.appendChild(liSM);
@@ -1114,7 +1132,7 @@ function renderResult(result, programs) {
     liMP.innerHTML = `<span class="r-icon">→</span><span>${t('r-apply-marketplace')}</span>`;
     list.appendChild(liMP);
   } else {
-    ['r-other1','r-prog-ehs','r-prog-hs','r-other3','r-other4','r-other5'].forEach(k => {
+    ['r-other4','r-other5','r-other-website'].forEach(k => {
       const li = document.createElement('li');
       li.innerHTML = `<span class="r-icon">→</span><span>${t(k)}</span>`;
       list.appendChild(li);
