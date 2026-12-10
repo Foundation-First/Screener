@@ -1125,9 +1125,12 @@ function renderResult(result, programs) {
       li.innerHTML = `<span class="r-icon">→</span><span>${t('r-prog-subsidy')}</span>`;
       list.appendChild(li);
     }
-    const liSM = document.createElement('li');
-    liSM.innerHTML = `<span class="r-icon">→</span><span>${t('r-apply-schoolmint')}</span>`;
-    list.appendChild(liSM);
+    // SchoolMint is for HS/VPI/MD only; subsidy applications go through CommonHelp.
+    if (programs.hs || programs.vpi || programs.md) {
+      const liSM = document.createElement('li');
+      liSM.innerHTML = `<span class="r-icon">→</span><span>${t('r-apply-schoolmint')}</span>`;
+      list.appendChild(liSM);
+    }
     const liMP = document.createElement('li');
     liMP.innerHTML = `<span class="r-icon">→</span><span>${t('r-apply-marketplace')}</span>`;
     list.appendChild(liMP);
